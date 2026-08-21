@@ -1,0 +1,21 @@
+# 系統暫存檔
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code 本機設定（不影響 .devcontainer）
+.vscode/
+
+# 匯出的暫存檔
+*.pdf
+*.docx
+*.doc
+*.odt
+
+# Node / npm（如未來需要擴充工具鏈）
+node_modules/
+
+# 暫存與備份
+*.tmp
+*.bak
+*~

@@ -1,0 +1,24 @@
+{
+  "name": "科展寫作環境 Science Fair Writing",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "yzhang.markdown-all-in-one",
+        "DavidAnson.vscode-markdownlint",
+        "shd101wyy.markdown-preview-enhanced"
+      ],
+      "settings": {
+        "editor.wordWrap": "on",
+        "editor.fontSize": 15,
+        "editor.minimap.enabled": false,
+        "markdown.preview.fontSize": 15,
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 1000
+      }
+    }
+  },
+  "postCreateCommand": "echo '✅ 科展寫作環境已就緒！請開啟 science_fair_template.md 開始撰寫。'"
+}
